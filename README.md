@@ -45,7 +45,7 @@ Database Schema challenge, session management, and comprehensive API and securit
 
 Project Report
 
-"View the VAPT Assessment Report" (OWASP-Juice-Shop-VAPT-Report.pdf)
+"View the VAPT Assessment Report" (OWASP-Juice-Shop-VAPT)
 
 Evidence
 
